@@ -18,7 +18,7 @@ scipy>=1.11.0
 pywin32>=306; sys_platform == "win32"
 
 # Optional browser automation (install ChromeDriver separately)
-selenium>=4.15.0
+selenium>=4.43.0
 
 # GUI support
 
