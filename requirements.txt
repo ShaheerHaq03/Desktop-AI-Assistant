@@ -23,7 +23,7 @@ selenium>=4.15.0
 # GUI support
 
 # JSON handling and validation
-jsonschema>=4.19.0
+jsonschema>=4.26.0
 
 # Backup and file handling
 
